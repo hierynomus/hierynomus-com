@@ -6,6 +6,7 @@ type: conference
 tags: [containers, supply-chain-security, sbom, images, production]
 conference_url: https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/
 featured: true
+slides_url: https://hierynomus.github.io/slides/mystery-meat
 ---
 
 You wouldn't serve mystery meat to guests — so why are you running it in your Kubernetes clusters?
